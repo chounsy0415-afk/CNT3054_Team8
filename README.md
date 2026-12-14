@@ -14,7 +14,7 @@
 | BERTopic 전처리 | `preprocess_bert.ipynb` | 문맥 보존을 위한 문장 단위 댓글 정제 |
 | BERTopic 분석 | `run_bert.ipynb` | 문장 임베딩, 밀도 기반 군집화 및 토픽 추출 |
 
-### 2. 데이터
+## 2. 데이터
 
 ### 2.1 데이터 수집
 **`collect_comments.py`**
